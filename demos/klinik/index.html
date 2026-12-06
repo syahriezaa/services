@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klinik Sehat Nusantara (Demo Template) — Dibuat oleh Syahrieza.dev</title>
+  <meta name="description" content="Contoh demo landing page klinik modern dengan filter layanan, estimasi biaya, dan form booking WhatsApp otomatis oleh Syahrieza.dev." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Banner atas penanda halaman demo -->
+  <div class="demo-banner">
+    <div class="container demo-banner__inner">
+      <p>
+        <strong>Contoh Demo Template oleh Syahrieza.dev</strong> — Konten, harga &amp; jadwal bersifat simulasi dan siap disesuaikan dengan bisnis Anda.
+      </p>
+      <a href="../../index.html#layanan" class="demo-banner__cta">
+        Pesan Website Seperti Ini →
+      </a>
+    </div>
+  </div>
+
+  <!-- Navigasi utama -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark" aria-hidden="true">+</span>
+        <span>Klinik Sehat <strong>Nusantara</strong></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi klinik">
+        <a href="#layanan">Layanan &amp; Biaya</a>
+        <a href="#booking">Booking Cepat</a>
+        <a href="#faq">FAQ</a>
+        <a href="#booking" class="btn btn--primary btn--sm">Buat Janji</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Klinik -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <span class="pill">Simulasi Klinik Pratama &amp; Gigi • Buka Senin–Sabtu</span>
+          <h1>Perawatan Kesehatan Nyaman dengan <span class="text-teal">Booking 1 Menit</span> Tanpa Antre Panjang</h1>
+          <p class="hero__desc">
+            Cek daftar layanan, kisaran biaya transparan, dan jadwalkan kunjungan langsung dari ponsel Anda. Terhubung otomatis ke WhatsApp admin klinik.
+          </p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn btn--primary">Booking via WhatsApp (Simulasi)</a>
+            <a href="#layanan" class="btn btn--secondary">Lihat Daftar Layanan</a>
+          </div>
+          <div class="hero__info">
+            <div class="info-chip">
+              <span class="info-chip__label">Jam Operasional (Simulasi)</span>
+              <strong>08.00 – 20.00 WIB</strong>
+            </div>
+            <div class="info-chip">
+              <span class="info-chip__label">Estimasi Respon Admin</span>
+              <strong>&lt; 10 Menit di Jam Kerja</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu jadwal singkat di sisi kanan -->
+        <aside class="schedule-card" aria-label="Ringkasan jadwal praktik simulasi">
+          <h2>Jadwal Praktik Hari Ini (Simulasi)</h2>
+          <p class="schedule-card__sub">Pilih poli yang sesuai kebutuhan Anda sebelum melakukan reservasi.</p>
+          <ul class="schedule-list">
+            <li>
+              <div>
+                <strong>Poli Umum &amp; Konsultasi</strong>
+                <span>dr. Rina Wijaya (Simulasi)</span>
+              </div>
+              <span class="time-badge">08.00 – 15.00</span>
+            </li>
+            <li>
+              <div>
+                <strong>Poli Gigi &amp; Scaling</strong>
+                <span>drg. Dimas Pratama (Simulasi)</span>
+              </div>
+              <span class="time-badge">10.00 – 19.00</span>
+            </li>
+            <li>
+              <div>
+                <strong>Cek Lab &amp; Vitamin Booster</strong>
+                <span>Tim Medis Terjadwal</span>
+              </div>
+              <span class="time-badge">08.00 – 17.00</span>
+            </li>
+          </ul>
+          <a href="#booking" class="btn btn--outline btn--full">Pilih Jadwal Kunjungan →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Daftar Layanan & Estimasi Biaya -->
+    <section class="section section--tinted" id="layanan">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">LAYANAN &amp; ESTIMASI BIAYA</span>
+          <h2>Transparan Sejak Awal Sebelum Berkunjung</h2>
+          <p>Klik tombol <strong>Pilih Layanan Ini</strong> pada kartu mana saja untuk langsung mengisi formulir booking di bawah.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter kategori layanan klinik">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua Layanan</button>
+          <button type="button" class="filter-btn" data-filter="gigi" aria-pressed="false">Poli Gigi</button>
+          <button type="button" class="filter-btn" data-filter="umum" aria-pressed="false">Poli Umum</button>
+          <button type="button" class="filter-btn" data-filter="estetika" aria-pressed="false">Estetika &amp; Lab</button>
+        </div>
+
+        <div class="grid grid--3" id="servicesGrid">
+          <article class="card service-card" data-category="gigi">
+            <div class="service-card__top">
+              <span class="cat-badge">Poli Gigi</span>
+              <span class="duration">± 45 menit</span>
+            </div>
+            <h3>Scaling &amp; Pembersihan Karang Gigi</h3>
+            <p class="price">Mulai Rp 250.000</p>
+            <p class="desc">Pembersihan plak dan karang gigi menyeluruh disertai konsultasi kesehatan gusi.</p>
+            <button type="button" class="btn btn--outline btn--full pick-service" data-service="Scaling & Pembersihan Karang Gigi (Mulai Rp 250.000)">
+              Pilih Layanan Ini
+            </button>
+          </article>
+
+          <article class="card service-card" data-category="gigi">
+            <div class="service-card__top">
+              <span class="cat-badge">Poli Gigi</span>
+              <span class="duration">± 40 menit</span>
+            </div>
+            <h3>Tambal Gigi Estetik</h3>
+            <p class="price">Mulai Rp 300.000</p>
+            <p class="desc">Penambalan gigi berlubang dengan bahan komposit sewarna gigi asli agar nyaman mengunyah.</p>
+            <button type="button" class="btn btn--outline btn--full pick-service" data-service="Tambal Gigi Estetik (Mulai Rp 300.000)">
+              Pilih Layanan Ini
+            </button>
+          </article>
+
+          <article class="card service-card" data-category="umum">
+            <div class="service-card__top">
+              <span class="cat-badge">Poli Umum</span>
+              <span class="duration">± 25 menit</span>
+            </div>
+            <h3>Konsultasi Dokter Umum &amp; Resep</h3>
+            <p class="price">Mulai Rp 95.000</p>
+            <p class="desc">Pemeriksaan keluhan harian, demam, tekanan darah, serta saran pengobatan lanjutan.</p>
+            <button type="button" class="btn btn--outline btn--full pick-service" data-service="Konsultasi Dokter Umum (Mulai Rp 95.000)">
+              Pilih Layanan Ini
+            </button>
+          </article>
+
+          <article class="card service-card" data-category="umum">
+            <div class="service-card__top">
+              <span class="cat-badge">Poli Umum</span>
+              <span class="duration">± 30 menit</span>
+            </div>
+            <h3>Medical Check-Up Dasar</h3>
+            <p class="price">Mulai Rp 220.000</p>
+            <p class="desc">Pemeriksaan tekanan darah, gula darah puasa, kolesterol total, dan asam urat.</p>
+            <button type="button" class="btn btn--outline btn--full pick-service" data-service="Medical Check-Up Dasar (Mulai Rp 220.000)">
+              Pilih Layanan Ini
+            </button>
+          </article>
+
+          <article class="card service-card" data-category="estetika">
+            <div class="service-card__top">
+              <span class="cat-badge">Estetika &amp; Lab</span>
+              <span class="duration">± 35 menit</span>
+            </div>
+            <h3>Infus Vitamin &amp; Imun Booster</h3>
+            <p class="price">Mulai Rp 350.000</p>
+            <p class="desc">Membantu pemulihan stamina setelah aktivitas padat di bawah pengawasan tenaga medis.</p>
+            <button type="button" class="btn btn--outline btn--full pick-service" data-service="Infus Vitamin & Imun Booster (Mulai Rp 350.000)">
+              Pilih Layanan Ini
+            </button>
+          </article>
+
+          <article class="card service-card" data-category="estetika">
+            <div class="service-card__top">
+              <span class="cat-badge">Estetika &amp; Lab</span>
+              <span class="duration">± 50 menit</span>
+            </div>
+            <h3>Perawatan Wajah Medis Dasar</h3>
+            <p class="price">Mulai Rp 280.000</p>
+            <p class="desc">Pembersihan komedo higienis dan hidrasi kulit sesuai konsultasi tipe kulit pasien.</p>
+            <button type="button" class="btn btn--outline btn--full pick-service" data-service="Perawatan Wajah Medis Dasar (Mulai Rp 280.000)">
+              Pilih Layanan Ini
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Booking WhatsApp Interaktif -->
+    <section class="section" id="booking">
+      <div class="container booking-layout">
+        <div class="booking-form-wrap">
+          <span class="eyebrow">FORMULIR RESERVASI CEPAT</span>
+          <h2>Simulasi Booking Kunjungan ke WhatsApp</h2>
+          <p class="booking-sub">
+            Isi data di bawah untuk melihat format pesan WhatsApp rapi yang otomatis siap dikirim ke admin klinik.
+          </p>
+
+          <form id="bookingForm" novalidate>
+            <div class="field">
+              <label for="patientName">Nama Lengkap Pasien *</label>
+              <input type="text" id="patientName" name="patientName" placeholder="Contoh: Budi Santoso" required />
+            </div>
+
+            <div class="field">
+              <label for="serviceSelect">Pilih Layanan *</label>
+              <select id="serviceSelect" name="serviceSelect" required>
+                <option value="">-- Pilih layanan yang dibutuhkan --</option>
+                <option value="Scaling & Pembersihan Karang Gigi (Mulai Rp 250.000)">Scaling &amp; Pembersihan Karang Gigi (Mulai Rp 250.000)</option>
+                <option value="Tambal Gigi Estetik (Mulai Rp 300.000)">Tambal Gigi Estetik (Mulai Rp 300.000)</option>
+                <option value="Konsultasi Dokter Umum (Mulai Rp 95.000)">Konsultasi Dokter Umum (Mulai Rp 95.000)</option>
+                <option value="Medical Check-Up Dasar (Mulai Rp 220.000)">Medical Check-Up Dasar (Mulai Rp 220.000)</option>
+                <option value="Infus Vitamin & Imun Booster (Mulai Rp 350.000)">Infus Vitamin &amp; Imun Booster (Mulai Rp 350.000)</option>
+                <option value="Perawatan Wajah Medis Dasar (Mulai Rp 280.000)">Perawatan Wajah Medis Dasar (Mulai Rp 280.000)</option>
+              </select>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="visitDay">Rencana Hari *</label>
+                <select id="visitDay" name="visitDay" required>
+                  <option value="Hari Ini">Hari Ini</option>
+                  <option value="Besok">Besok</option>
+                  <option value="Senin">Senin</option>
+                  <option value="Selasa">Selasa</option>
+                  <option value="Rabu">Rabu</option>
+                  <option value="Kamis">Kamis</option>
+                  <option value="Jumat">Jumat</option>
+                  <option value="Sabtu">Sabtu</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="visitTime">Preferensi Sesi *</label>
+                <select id="visitTime" name="visitTime" required>
+                  <option value="Pagi (08.00 – 12.00)">Pagi (08.00 – 12.00)</option>
+                  <option value="Siang (12.00 – 16.00)">Siang (12.00 – 16.00)</option>
+                  <option value="Sore (16.00 – 20.00)">Sore (16.00 – 20.00)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="notes">Catatan / Keluhan Singkat (Opsional)</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Contoh: Gigi geraham kanan terasa ngilu sejak kemarin"></textarea>
+            </div>
+
+            <p class="form-error" id="formError" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Buat Pratinjau Pesan WhatsApp
+            </button>
+          </form>
+        </div>
+
+        <aside class="preview-card" aria-label="Pratinjau pesan WhatsApp">
+          <div class="preview-card__head">
+            <span class="cat-badge">Pratinjau Pesan Otomatis</span>
+          </div>
+          <h3>Format Pesan yang Diterima Admin</h3>
+          <pre class="whatsapp-preview" id="whatsappPreview">Halo Admin Klinik Sehat Nusantara,
+Saya ingin membuat janji kunjungan:
+- Nama: [Nama Pasien]
+- Layanan: [Pilih Layanan]
+- Jadwal: Hari Ini — Pagi (08.00 – 12.00)
+- Catatan: -
+
+Mohon konfirmasi ketersediaan slotnya. Terima kasih.</pre>
+
+          <button type="button" class="btn btn--secondary btn--full" id="copyBookingBtn">
+            Salin Pesan Booking
+          </button>
+
+          <p class="preview-note">
+            <strong>Catatan Implementasi Asli:</strong> Pada website klien sebenarnya, tombol ini langsung membuka tautan <code>https://wa.me/62...</code> milik klinik dengan pesan di atas sudah terisi otomatis.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--tinted" id="faq">
+      <div class="container faq-wrap">
+        <div class="section__head">
+          <span class="eyebrow">PERTANYAAN UMUM</span>
+          <h2>Informasi Sebelum Anda Berkunjung</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Apakah wajib booking dulu sebelum datang ke klinik?</summary>
+            <p>Pasien walk-in tetap dilayani, namun pasien yang melakukan booking lebih dulu mendapat prioritas jam praktik agar tidak perlu menunggu lama.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Berapa lama waktu tunggu setelah booking dikonfirmasi?</summary>
+            <p>Disarankan datang 10 menit sebelum sesi pilihan Anda untuk verifikasi data singkat di meja registrasi.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Metode pembayaran apa saja yang didukung di halaman asli?</summary>
+            <p>Website dapat dilengkapi informasi pembayaran tunai, QRIS, debit/transfer, atau integrasi pembayaran DP otomatis via Midtrans bila dibutuhkan.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Bisakah template ini diubah sesuai warna, logo, dan nama bisnis saya?</summary>
+            <p>Bisa. Seluruh teks, daftar harga, foto klinik, peta Google Maps, dan nomor WhatsApp asli bisnis Anda akan disesuaikan dalam 3–4 hari kerja.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Template Demo Klinik oleh <strong>Syahrieza.dev</strong> — Cepat, mobile-first, dan bebas biaya bulanan server.</p>
+      <a href="../../index.html" class="footer__cta">Lihat Portofolio &amp; Paket Pembuatan Web →</a>
+    </div>
+  </footer>
+
+  <!-- Toast notifikasi di bawah layar (durasi 3 detik) -->
+  <div class="toast" id="demoToast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

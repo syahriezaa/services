@@ -438,6 +438,12 @@ button {
   color: var(--text-primary);
 }
 
+.service-card__actions {
+  margin-top: auto;
+  display: grid;
+  gap: 10px;
+}
+
 .feature-list {
   margin: 0 0 22px;
   padding-left: 18px;
