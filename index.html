@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syahrieza Ilham Noor Fauzi — Fullstack, Flutter &amp; AI Engineer Freelance</title>
+  <meta name="description" content="Jasa freelance dan remote development oleh Syahrieza Ilham Noor Fauzi: Integrasi Midtrans &amp; Webhook, Flutter Bug Fix &amp; API, AI/LLM/RAG &amp; Automasi Workflow, serta Landing Page &amp; Web App Cepat." />
+  <meta property="og:title" content="Syahrieza.dev — Jasa Fullstack, Flutter &amp; AI Automation" />
+  <meta property="og:description" content="Software Engineer berpengalaman sejak Mei 2023. Siap bantu proyek fixed-scope cepat selesai: Midtrans Payment, Flutter App, AI/RAG, dan React/Next.js." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigasi utama lengket di bagian atas -->
+  <header class="navbar" id="top">
+    <div class="container navbar__inner">
+      <a href="#top" class="brand" aria-label="Beranda Syahrieza.dev">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span>Syahrieza<span class="brand__accent">.dev</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        data-i18n-aria="nav_toggle_aria"
+        aria-label="Buka menu navigasi"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi halaman">
+        <a href="#layanan" class="nav-link" data-i18n="nav_services">Layanan</a>
+        <a href="#proyek" class="nav-link" data-i18n="nav_projects">Proyek</a>
+        <a href="#alur-kerja" class="nav-link" data-i18n="nav_process">Alur Kerja</a>
+        <a href="#kontak" class="nav-link" data-i18n="nav_contact">Kontak</a>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="lang-toggle"
+            id="langToggle"
+            aria-label="Ganti bahasa ke Inggris"
+          >
+            <span class="lang-toggle__badge" id="langLabel">ID / EN</span>
+          </button>
+          <a
+            href="mailto:syahriezafauzi1@gmail.com?subject=Diskusi%20Proyek%20Freelance"
+            class="btn btn--primary btn--sm"
+            data-i18n="nav_cta"
+          >
+            Diskusi Proyek
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bagian Hero -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="status-pill reveal">
+          <span class="status-pill__pulse" aria-hidden="true"></span>
+          <span data-i18n="hero_status">Tersedia untuk Freelance &amp; Remote • 5–15 jam/minggu</span>
+        </div>
+
+        <h1 class="hero__title reveal" data-i18n="hero_title">
+          Solusi Cepat untuk <span class="text-accent">Integrasi Midtrans</span>, Aplikasi <span class="text-accent">Flutter</span>, <span class="text-accent">AI/RAG</span>, dan <span class="text-accent">Web App</span>.
+        </h1>
+
+        <p class="hero__subtitle reveal" data-i18n="hero_subtitle">
+          Saya Syahrieza Ilham Noor Fauzi, Software Engineer (sejak Mei 2023) yang terbiasa mengirim fitur produksi end-to-end: React/Next.js, Node.js/Fastify, Python/FastAPI, Flutter, dan integrasi AI/LLM. Paket fixed-scope dengan progres transparan dalam 2–7 hari.
+        </p>
+
+        <div class="hero__cta reveal">
+          <a
+            href="mailto:syahriezafauzi1@gmail.com?subject=Konsultasi%20Proyek%20Freelance&amp;body=Halo%20Syahrieza%2C%0A%0ASaya%20ingin%20diskusi%20tentang%20kebutuhan%20proyek%20berikut%3A%0A-%20Jenis%20layanan%3A%0A-%20Target%20waktu%3A%0A-%20Detail%20singkat%3A"
+            class="btn btn--primary"
+            data-i18n="hero_cta_primary"
+          >
+            Hubungi via Email
+          </a>
+          <a href="#layanan" class="btn btn--secondary" data-i18n="hero_cta_secondary">
+            Lihat Paket Jasa
+          </a>
+        </div>
+
+        <div class="hero__meta reveal">
+          <a href="https://github.com/syahriezaa" target="_blank" rel="noopener noreferrer" class="meta-link">
+            GitHub (@syahriezaa)
+          </a>
+          <span class="meta-sep" aria-hidden="true">•</span>
+          <a href="https://linkedin.com/in/syahrieza-ilham-noor-fauzi-a28747348" target="_blank" rel="noopener noreferrer" class="meta-link">
+            LinkedIn
+          </a>
+          <span class="meta-sep" aria-hidden="true">•</span>
+          <span class="meta-text" data-i18n="hero_location">Blitar, Indonesia (WIB / UTC+7 • Siap overlap global mulai 01.00 WIB)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian 4 Paket Jasa Cepat -->
+    <section class="section" id="layanan">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow" data-i18n="services_eyebrow">PAKET JASA FIXED-SCOPE</span>
+          <h2 class="section__title" data-i18n="services_title">Fokus pada Masalah Spesifik, Cepat Selesai</h2>
+          <p class="section__desc" data-i18n="services_desc">
+            Estimasi transparan tanpa biaya tersembunyi. Skema pembayaran aman: DP 50% di awal dan pelunasan 50% setelah demo siap rilis.
+          </p>
+        </div>
+
+        <div class="grid grid--2">
+          <!-- Paket 1: Midtrans -->
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="badge badge--accent" data-i18n="pkg1_tag">Backend &amp; Payment</span>
+              <span class="service-card__time" data-i18n="pkg1_time">2–5 hari</span>
+            </div>
+            <h3 class="card__title" data-i18n="pkg1_title">Integrasi Midtrans &amp; Payment Webhook</h3>
+            <p class="service-card__price" data-i18n="pkg1_price">Rp 1jt – Rp 3,5jt</p>
+            <p class="card__desc" data-i18n="pkg1_desc">
+              Solusi tuntas untuk sistem pembayaran Snap atau Core API yang sering tersendat di verifikasi webhook, idempotency, atau pencatatan transaksi multi-tenant.
+            </p>
+            <ul class="feature-list">
+              <li data-i18n="pkg1_f1">Integrasi Midtrans Snap / Core API ke Node.js, Python, atau Laravel</li>
+              <li data-i18n="pkg1_f2">Validasi signature key (HMAC/SHA), webhook routing &amp; retry otomatis</li>
+              <li data-i18n="pkg1_f3">Audit log transaksi &amp; dashboard pemantauan status dasar</li>
+              <li data-i18n="pkg1_f4">Pengujian sandbox hingga siap production + dokumentasi endpoint</li>
+            </ul>
+            <a
+              href="mailto:syahriezafauzi1@gmail.com?subject=Order%20Paket%20Integrasi%20Midtrans%20%26%20Webhook&amp;body=Halo%20Syahrieza%2C%0A%0ASaya%20tertarik%20dengan%20paket%20Integrasi%20Midtrans%20%26%20Payment%20Webhook.%0A-%20Stack%20backend%20saat%20ini%3A%0A-%20Kebutuhan%20(Snap%2FCore%20API%2FWebhook)%3A%0A-%20Target%20selesai%3A"
+              class="btn btn--outline btn--full"
+              data-i18n="pkg_cta"
+            >
+              Pesan Paket Ini
+            </a>
+          </article>
+
+          <!-- Paket 2: Flutter -->
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="badge badge--accent" data-i18n="pkg2_tag">Mobile App</span>
+              <span class="service-card__time" data-i18n="pkg2_time">2–5 hari</span>
+            </div>
+            <h3 class="card__title" data-i18n="pkg2_title">Flutter Bug Fix, Integrasi API &amp; Sprint Fitur</h3>
+            <p class="service-card__price" data-i18n="pkg2_price">Rp 750rb – Rp 2,5jt</p>
+            <p class="card__desc" data-i18n="pkg2_desc">
+              Membantu tim atau pemilik aplikasi Flutter yang mengalami crash, kendala state management, atau butuh tambahan fitur baru dengan arsitektur bersih.
+            </p>
+            <ul class="feature-list">
+              <li data-i18n="pkg2_f1">Perbaikan bug UI overflow, crash lifecycle, dan state GetX</li>
+              <li data-i18n="pkg2_f2">Integrasi REST API (Dio), bearer-token auth &amp; refresh flow</li>
+              <li data-i18n="pkg2_f3">Notifikasi lokal terjadwal, upload/kompres gambar, atau MQTT realtime</li>
+              <li data-i18n="pkg2_f4">Kode rapi terpisah (view, controller, repository, model)</li>
+            </ul>
+            <a
+              href="mailto:syahriezafauzi1@gmail.com?subject=Order%20Paket%20Flutter%20Bug%20Fix%20%26%20API&amp;body=Halo%20Syahrieza%2C%0A%0ASaya%20membutuhkan%20bantuan%20untuk%20aplikasi%20Flutter.%0A-%20Kendala%20atau%20fitur%20yang%20dibutuhkan%3A%0A-%20Versi%20Flutter%20%26%20State%20Management%3A%0A-%20Target%20selesai%3A"
+              class="btn btn--outline btn--full"
+              data-i18n="pkg_cta"
+            >
+              Pesan Paket Ini
+            </a>
+          </article>
+
+          <!-- Paket 3: AI & Automasi -->
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="badge badge--accent" data-i18n="pkg3_tag">AI &amp; Automasi</span>
+              <span class="service-card__time" data-i18n="pkg3_time">3–7 hari</span>
+            </div>
+            <h3 class="card__title" data-i18n="pkg3_title">Integrasi AI/LLM/RAG &amp; Automasi Workflow</h3>
+            <p class="service-card__price" data-i18n="pkg3_price">Rp 1,5jt – Rp 4jt</p>
+            <p class="card__desc" data-i18n="pkg3_desc">
+              Hubungkan dokumen internal, API bisnis, dan model LLM (OpenAI, Gemini, Anthropic) atau otomasi tugas berulang menggunakan n8n, Make, dan Python/Node.
+            </p>
+            <ul class="feature-list">
+              <li data-i18n="pkg3_f1">Pipeline RAG (pencarian dokumen &amp; pgvector) dengan sitasi jawaban</li>
+              <li data-i18n="pkg3_f2">Integrasi API LLM, tool/function calling, &amp; guardrails output</li>
+              <li data-i18n="pkg3_f3">Automasi workflow n8n / Make: webhook, form, email, hingga database</li>
+              <li data-i18n="pkg3_f4">Endpoint FastAPI atau Fastify siap integrasi ke aplikasi Anda</li>
+            </ul>
+            <a
+              href="mailto:syahriezafauzi1@gmail.com?subject=Order%20Paket%20AI%2FRAG%20%26%20Automasi&amp;body=Halo%20Syahrieza%2C%0A%0ASaya%20ingin%20membangun%20fitur%20AI%20atau%20automasi%20workflow.%0A-%20Alur%20yang%20ingin%20diotomatisasi%3A%0A-%20Sumber%20data%20%2F%20aplikasi%20terkait%3A%0A-%20Target%20selesai%3A"
+              class="btn btn--outline btn--full"
+              data-i18n="pkg_cta"
+            >
+              Pesan Paket Ini
+            </a>
+          </article>
+
+          <!-- Paket 4: Landing Page & Web App -->
+          <article class="card service-card reveal">
+            <div class="service-card__top">
+              <span class="badge badge--accent" data-i18n="pkg4_tag">Web Frontend &amp; Fullstack</span>
+              <span class="service-card__time" data-i18n="pkg4_time">3–7 hari</span>
+            </div>
+            <h3 class="card__title" data-i18n="pkg4_title">Landing Page &amp; Web App Cepat (React / Next.js / Node)</h3>
+            <p class="service-card__price" data-i18n="pkg4_price">Rp 1jt – Rp 3,5jt</p>
+            <p class="card__desc" data-i18n="pkg4_desc">
+              Bangun halaman penawaran yang cepat, mobile-first, dan siap konversi, atau selesaikan fitur web app dengan React/Next.js dan backend SQL.
+            </p>
+            <ul class="feature-list">
+              <li data-i18n="pkg4_f1">Desain modern responsif (mobile hingga desktop) &amp; SEO dasar</li>
+              <li data-i18n="pkg4_f2">Integrasi tombol order/konsultasi WhatsApp, formulir, &amp; API</li>
+              <li data-i18n="pkg4_f3">Dashboard admin atau autentikasi pengguna (jika dibutuhkan)</li>
+              <li data-i18n="pkg4_f4">Deploy gratis ke Vercel / Cloudflare Pages / VPS Anda</li>
+            </ul>
+            <a
+              href="mailto:syahriezafauzi1@gmail.com?subject=Order%20Paket%20Landing%20Page%20%2F%20Web%20App&amp;body=Halo%20Syahrieza%2C%0A%0ASaya%20ingin%20membuat%20landing%20page%20atau%20fitur%20web%20app.%0A-%20Jenis%20bisnis%20%2F%20produk%3A%0A-%20Halaman%20atau%20fitur%20utama%3A%0A-%20Target%20selesai%3A"
+              class="btn btn--outline btn--full"
+              data-i18n="pkg_cta"
+            >
+              Pesan Paket Ini
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Proyek Nyata -->
+    <section class="section section--alt" id="proyek">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow" data-i18n="projects_eyebrow">BUKTI KERJA NYATA</span>
+          <h2 class="section__title" data-i18n="projects_title">Proyek Produksi &amp; Portofolio Terverifikasi</h2>
+          <p class="section__desc" data-i18n="projects_desc">
+            Seluruh sistem di bawah ini benar-benar dibangun dan dijalankan secara nyata—bukan sekadar template latihan.
+          </p>
+        </div>
+
+        <!-- Tombol filter kategori -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter kategori proyek">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="filter_all">
+            Semua
+          </button>
+          <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false" data-i18n="filter_fullstack">
+            Fullstack &amp; Backend
+          </button>
+          <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false" data-i18n="filter_ai">
+            AI &amp; LLM
+          </button>
+          <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false" data-i18n="filter_mobile">
+            Flutter Mobile
+          </button>
+        </div>
+
+        <div class="grid grid--3" id="projectsGrid">
+          <!-- Proyek 1: Payment Bridge -->
+          <article class="card project-card reveal" data-category="fullstack">
+            <div class="project-card__head">
+              <span class="badge" data-i18n="cat_fullstack">Fullstack &amp; Backend</span>
+            </div>
+            <h3 class="card__title">Midtrans Multi-Tenant Payment Bridge</h3>
+            <p class="card__desc" data-i18n="proj1_desc">
+              Infrastruktur pembayaran multi-tenant berbasis Node.js, TypeScript, dan Fastify: validasi &amp; routing webhook, proxy Midtrans Snap, signing kriptografi HMAC/SHA, retry asinkron, audit logging, serta dashboard admin React/Vite dengan test unit, integrasi, dan E2E.
+            </p>
+            <div class="tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Fastify</span>
+              <span class="tag">React</span>
+              <span class="tag">Midtrans</span>
+            </div>
+            <a href="https://github.com/syahriezaa/payment-bridge" target="_blank" rel="noopener noreferrer" class="card__link" data-i18n="proj_view_repo">
+              Lihat Repository GitHub →
+            </a>
+          </article>
+
+          <!-- Proyek 2: INADIA -->
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-card__head">
+              <span class="badge" data-i18n="cat_ai">AI &amp; LLM</span>
+            </div>
+            <h3 class="card__title">INADIA — AI Application Platform</h3>
+            <p class="card__desc" data-i18n="proj2_desc">
+              Platform aplikasi AI yang sudah live dan terus diiterasi end-to-end: antarmuka React, integrasi backend API, layanan LLM, serta pipeline retrieval/RAG untuk kebutuhan produk nyata.
+            </p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">LLM API</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Fullstack API</span>
+            </div>
+            <a href="https://inadia.junaidi-ai.com" target="_blank" rel="noopener noreferrer" class="card__link" data-i18n="proj_view_live">
+              Kunjungi Produk Live →
+            </a>
+          </article>
+
+          <!-- Proyek 3: JUMEDIC -->
+          <article class="card project-card reveal" data-category="ai">
+            <div class="project-card__head">
+              <span class="badge" data-i18n="cat_ai">AI &amp; LLM</span>
+            </div>
+            <h3 class="card__title">JUMEDIC — Medical Workflow App</h3>
+            <p class="card__desc" data-i18n="proj3_desc">
+              Aplikasi alur kerja medis yang menghubungkan antarmuka pengguna dengan layanan backend cerdas dan pemrosesan data terstruktur, berfokus pada keandalan dan kemudahan pakai di konteks klinis.
+            </p>
+            <div class="tags">
+              <span class="tag">Healthcare Workflow</span>
+              <span class="tag">Backend AI</span>
+              <span class="tag">Structured Data</span>
+            </div>
+            <a href="https://jumedic.tech" target="_blank" rel="noopener noreferrer" class="card__link" data-i18n="proj_view_live">
+              Kunjungi Produk Live →
+            </a>
+          </article>
+
+          <!-- Proyek 4: Brotani -->
+          <article class="card project-card reveal" data-category="mobile">
+            <div class="project-card__head">
+              <span class="badge" data-i18n="cat_mobile">Flutter Mobile</span>
+            </div>
+            <h3 class="card__title">Brotani — Greenhouse Management App</h3>
+            <p class="card__desc" data-i18n="proj4_desc">
+              Aplikasi Flutter untuk manajemen lahan &amp; greenhouse: autentikasi bearer token, alur pembuatan multi-langkah, monitoring sensor &amp; kontrol aktuator realtime via MQTT dengan reconnect handling, serta upload/crop/kompres gambar.
+            </p>
+            <div class="tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">GetX</span>
+              <span class="tag">Dio</span>
+              <span class="tag">MQTT</span>
+            </div>
+            <a href="https://github.com/syahriezaa" target="_blank" rel="noopener noreferrer" class="card__link" data-i18n="proj_view_github">
+              Lihat Profil GitHub →
+            </a>
+          </article>
+
+          <!-- Proyek 5: Makobat -->
+          <article class="card project-card reveal" data-category="mobile">
+            <div class="project-card__head">
+              <span class="badge" data-i18n="cat_mobile">Flutter Mobile</span>
+            </div>
+            <h3 class="card__title">Makobat — Medication Adherence App</h3>
+            <p class="card__desc" data-i18n="proj5_desc">
+              Aplikasi pengingat konsumsi obat dengan jadwal pagi/siang/malam, statistik kepatuhan mingguan &amp; bulanan, penyimpanan lokal, integrasi REST API, dan penjadwalan notifikasi lokal berbasis timezone.
+            </p>
+            <div class="tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Local Notifications</span>
+              <span class="tag">REST API</span>
+              <span class="tag">Local Storage</span>
+            </div>
+            <a href="https://github.com/syahriezaa" target="_blank" rel="noopener noreferrer" class="card__link" data-i18n="proj_view_github">
+              Lihat Profil GitHub →
+            </a>
+          </article>
+
+          <!-- Proyek 6: CarePro Japan -->
+          <article class="card project-card reveal" data-category="fullstack">
+            <div class="project-card__head">
+              <span class="badge" data-i18n="cat_fullstack">Fullstack &amp; Backend</span>
+            </div>
+            <h3 class="card__title">CarePro Japan Backend</h3>
+            <p class="card__desc" data-i18n="proj6_desc">
+              Backend ASP.NET Core 8 dengan Clean Architecture (API, Application, Infrastructure, Domain), autentikasi Identity + JWT, persistensi MySQL lewat EF Core, serta pola logika aplikasi bergaya CQRS untuk produk kesehatan pasar Jepang.
+            </p>
+            <div class="tags">
+              <span class="tag">ASP.NET Core 8</span>
+              <span class="tag">C#</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Clean Architecture</span>
+            </div>
+            <a href="https://github.com/syahriezaa" target="_blank" rel="noopener noreferrer" class="card__link" data-i18n="proj_view_github">
+              Lihat Profil GitHub →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Alur Kerja Transparan -->
+    <section class="section" id="alur-kerja">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__eyebrow" data-i18n="process_eyebrow">ALUR KERJA TRANSPARAN</span>
+          <h2 class="section__title" data-i18n="process_title">Proses Kerja Jelas dari Awal hingga Serah Terima</h2>
+          <p class="section__desc" data-i18n="process_desc">
+            Dirancang agar klien tenang soal timeline, kualitas kode, dan keamanan pembayaran.
+          </p>
+        </div>
+
+        <div class="grid grid--4">
+          <div class="card step-card reveal">
+            <span class="step-card__num">01</span>
+            <h3 class="card__title" data-i18n="step1_title">Diskusi 15 Menit</h3>
+            <p class="card__desc" data-i18n="step1_desc">
+              Kirim detail kendala atau target fitur Anda. Saya bantu petakan solusi tercepat beserta estimasi biaya dan waktu.
+            </p>
+          </div>
+          <div class="card step-card reveal">
+            <span class="step-card__num">02</span>
+            <h3 class="card__title" data-i18n="step2_title">Scope &amp; DP 50%</h3>
+            <p class="card__desc" data-i18n="step2_desc">
+              Ruang lingkup fitur, kriteria selesai, dan batas revisi disepakati tertulis sebelum pengerjaan dimulai.
+            </p>
+          </div>
+          <div class="card step-card reveal">
+            <span class="step-card__num">03</span>
+            <h3 class="card__title" data-i18n="step3_title">Eksekusi &amp; Demo</h3>
+            <p class="card__desc" data-i18n="step3_desc">
+              Update progres berkala via staging link, video singkat, atau PR GitHub agar Anda bisa cek langsung sebelum final.
+            </p>
+          </div>
+          <div class="card step-card reveal">
+            <span class="step-card__num">04</span>
+            <h3 class="card__title" data-i18n="step4_title">Pelunasan &amp; Handover</h3>
+            <p class="card__desc" data-i18n="step4_desc">
+              Setelah demo disetujui dan pelunasan 50% selesai, source code penuh, akses repo, dan panduan singkat diserahkan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian Kontak & Zona Waktu -->
+    <section class="section section--alt" id="kontak">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-box__info">
+            <span class="section__eyebrow" data-i18n="contact_eyebrow">MARI BERKOLABORASI</span>
+            <h2 class="section__title" data-i18n="contact_title">Punya Proyek Mendesak atau Slot Remote?</h2>
+            <p class="section__desc" data-i18n="contact_desc">
+              Kirim brief singkat atau tautan lowongan kontrak/freelance. Saya merespons dalam hitungan jam dan siap bekerja di zona waktu WIB (UTC+7) maupun overlap luar negeri mulai 01.00 WIB.
+            </p>
+
+            <div class="contact-box__actions">
+              <button
+                type="button"
+                class="btn btn--primary"
+                id="copyEmailBtn"
+                data-email="syahriezafauzi1@gmail.com"
+                data-i18n="contact_copy"
+              >
+                Salin Email: syahriezafauzi1@gmail.com
+              </button>
+              <a
+                href="mailto:syahriezafauzi1@gmail.com?subject=Penawaran%20Proyek%20%2F%20Kerja%20Remote"
+                class="btn btn--secondary"
+                data-i18n="contact_email_btn"
+              >
+                Kirim Email Langsung
+              </a>
+              <!-- Opsional: tambahkan tautan WhatsApp Anda sendiri di bawah ini setelah mengisi nomor aktif:
+              <a href="https://wa.me/628XXXXXXXXXX" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Chat WhatsApp</a>
+              -->
+            </div>
+          </div>
+
+          <div class="contact-box__meta">
+            <div class="meta-item">
+              <span class="meta-item__label" data-i18n="meta_edu_label">Pendidikan</span>
+              <span class="meta-item__value">S1 Teknik Informatika — Universitas Negeri Malang</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-item__label" data-i18n="meta_lang_label">Bahasa</span>
+              <span class="meta-item__value" data-i18n="meta_lang_val">Indonesia (Native) • English (Profesional)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-item__label" data-i18n="meta_links_label">Tautan Resmi</span>
+              <div class="meta-item__links">
+                <a href="https://github.com/syahriezaa" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/syahrieza-ilham-noor-fauzi-a28747348" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://inadia.junaidi-ai.com" target="_blank" rel="noopener noreferrer">INADIA</a>
+                <a href="https://jumedic.tech" target="_blank" rel="noopener noreferrer">JUMEDIC</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p data-i18n="footer_copy">© 2026 Syahrieza Ilham Noor Fauzi. Dibuat ringan dan siap deploy gratis.</p>
+      <a href="#top" class="footer__top" data-i18n="footer_top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast notifikasi di bagian bawah layar (durasi 3 detik) -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
