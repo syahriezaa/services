@@ -184,16 +184,18 @@ function initThreeScene() {
   window.addEventListener('scroll', updateScrollProgress, { passive: true });
   updateScrollProgress();
 
-  // Penyesuaian posisi responsif antara layar desktop (kanan hero) dan mobile (tengah halus)
+  // Penyesuaian posisi responsif antara layar lebar/tablet (kanan hero) dan mobile (tengah halus)
   function applyLayoutTransform(scrollProgress) {
-    const isDesktop = window.innerWidth >= 1024;
-    const heroX = isDesktop ? 2.15 : 0.0;
-    const heroY = isDesktop ? 0.05 : 0.75;
-    const scaleBase = isDesktop ? 1.0 : 0.72;
+    const w = window.innerWidth;
+    const isDesktop = w >= 1024;
+    const isTablet = w >= 768 && w < 1024;
+    const heroX = isDesktop ? 2.35 : isTablet ? 1.65 : 0.0;
+    const heroY = isDesktop || isTablet ? 0.05 : 0.85;
+    const scaleBase = isDesktop ? 1.0 : isTablet ? 0.86 : 0.7;
 
     // Koreografi scroll: hero di kanan -> meredup ke tengah saat baca paket/karya -> naik lembut di kontak
     const midBlend = Math.sin(scrollProgress * Math.PI);
-    const posX = THREE.MathUtils.lerp(heroX, isDesktop ? 0.35 : 0.0, midBlend);
+    const posX = THREE.MathUtils.lerp(heroX, isDesktop || isTablet ? 0.45 : 0.0, midBlend);
     const posY = THREE.MathUtils.lerp(heroY, -0.25, midBlend) + scrollProgress * 0.45;
     const posZ = -midBlend * 1.45;
 
