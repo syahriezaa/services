@@ -1,77 +1,66 @@
-// Kamus terjemahan antarmuka Bahasa Indonesia (default) dan Bahasa Inggris
+// Kamus terjemahan Bahasa Indonesia (default) dan Bahasa Inggris
 const translations = {
   id: {
     nav_services: 'Layanan',
-    nav_projects: 'Proyek',
-    nav_process: 'Alur Kerja',
+    nav_projects: 'Karya',
+    nav_process: 'Proses',
     nav_contact: 'Kontak',
     nav_cta: 'Diskusi Proyek',
     nav_toggle_aria: 'Buka menu navigasi',
-    hero_status: 'Tersedia untuk Freelance & Remote • 5–15 jam/minggu',
-    hero_title:
-      'Solusi Cepat untuk <span class="text-accent">Integrasi Midtrans</span>, Aplikasi <span class="text-accent">Flutter</span>, <span class="text-accent">AI/RAG</span>, dan <span class="text-accent">Web App</span>.',
+    hero_index: '00 / ENGINEER — BLITAR, ID (UTC+7)',
+    hero_status: 'Tersedia • 5–15 jam/minggu',
+    hero_title: 'Sistem produksi yang rapi—dari payment gateway hingga AI.',
     hero_subtitle:
-      'Saya Syahrieza Ilham Noor Fauzi, Software Engineer (sejak Mei 2023) yang terbiasa mengirim fitur produksi end-to-end: React/Next.js, Node.js/Fastify, Python/FastAPI, Flutter, dan integrasi AI/LLM. Paket fixed-scope dengan progres transparan dalam 2–7 hari.',
-    hero_cta_primary: 'Hubungi via Email',
-    hero_cta_secondary: 'Lihat Paket Jasa',
-    hero_location: 'Blitar, Indonesia (WIB / UTC+7 • Siap overlap global mulai 01.00 WIB)',
-    services_eyebrow: 'PAKET JASA FIXED-SCOPE',
-    services_title: 'Fokus pada Masalah Spesifik, Cepat Selesai',
+      'Saya Syahrieza Ilham Noor Fauzi. Sejak Mei 2023 membangun aplikasi web, mobile Flutter, dan workflow AI end-to-end dengan fokus pada keandalan transaksi, arsitektur bersih, dan eksekusi cepat.',
+    hero_cta_primary: 'Diskusi Proyek →',
+    hero_cta_secondary: 'Lihat Paket & Harga',
+    hero_fact_exp: 'Sejak Mei 2023',
+    hero_fact_tz: 'Overlap 01.00 WIB',
+    hero_hint: 'Interaktif 3D • Geser kursor',
+    services_index: '01 / PAKET FIXED-SCOPE',
+    services_title: 'Lingkup Jelas, Harga Transparan, Selesai dalam Hitungan Hari',
     services_desc:
-      'Estimasi transparan tanpa biaya tersembunyi. Skema pembayaran aman: DP 50% di awal dan pelunasan 50% setelah demo siap rilis.',
+      'Cocok untuk tim produk maupun bisnis yang butuh eksekusi teknis cepat tanpa proses rekrutmen panjang. Termin aman: DP 50% di awal dan 50% setelah demo staging disetujui.',
     pkg1_tag: 'Backend & Payment',
-    pkg1_time: '2–5 hari',
     pkg1_title: 'Integrasi Midtrans & Payment Webhook',
-    pkg1_price: 'Rp 1jt – Rp 3,5jt',
     pkg1_desc:
-      'Solusi tuntas untuk sistem pembayaran Snap atau Core API yang sering tersendat di verifikasi webhook, idempotency, atau pencatatan transaksi multi-tenant.',
-    pkg1_f1: 'Integrasi Midtrans Snap / Core API ke Node.js, Python, atau Laravel',
-    pkg1_f2: 'Validasi signature key (HMAC/SHA), webhook routing & retry otomatis',
-    pkg1_f3: 'Audit log transaksi & dashboard pemantauan status dasar',
-    pkg1_f4: 'Pengujian sandbox hingga siap production + dokumentasi endpoint',
-    pkg2_tag: 'Mobile App',
-    pkg2_time: '2–5 hari',
+      'Integrasi Snap atau Core API yang tahan error di production: validasi signature key (HMAC/SHA), idempotency anti-duplikasi, retry asinkron, hingga audit log transaksi di Node.js, Python, atau Laravel.',
+    pkg1_price: 'Rp 1jt – Rp 3,5jt',
+    pkg1_time: 'Estimasi 2–5 hari',
+    pkg2_tag: 'Flutter Mobile',
     pkg2_title: 'Flutter Bug Fix, Integrasi API & Sprint Fitur',
-    pkg2_price: 'Rp 750rb – Rp 2,5jt',
     pkg2_desc:
-      'Membantu tim atau pemilik aplikasi Flutter yang mengalami crash, kendala state management, atau butuh tambahan fitur baru dengan arsitektur bersih.',
-    pkg2_f1: 'Perbaikan bug UI overflow, crash lifecycle, dan state GetX',
-    pkg2_f2: 'Integrasi REST API (Dio), bearer-token auth & refresh flow',
-    pkg2_f3: 'Notifikasi lokal terjadwal, upload/kompres gambar, atau MQTT realtime',
-    pkg2_f4: 'Kode rapi terpisah (view, controller, repository, model)',
+      'Perbaikan crash, UI overflow, atau kendala GetX/lifecycle; integrasi REST API (Dio) dengan bearer-token auth; serta modul notifikasi lokal terjadwal, kompresi gambar, atau realtime MQTT.',
+    pkg2_price: 'Rp 750rb – Rp 2,5jt',
+    pkg2_time: 'Estimasi 2–5 hari',
     pkg3_tag: 'AI & Automasi',
-    pkg3_time: '3–7 hari',
-    pkg3_title: 'Integrasi AI/LLM/RAG & Automasi Workflow',
-    pkg3_price: 'Rp 1,5jt – Rp 4jt',
+    pkg3_title: 'Pipeline AI / RAG & Automasi Workflow',
     pkg3_desc:
-      'Hubungkan dokumen internal, API bisnis, dan model LLM (OpenAI, Gemini, Anthropic) atau otomasi tugas berulang menggunakan n8n, Make, dan Python/Node.',
-    pkg3_f1: 'Pipeline RAG (pencarian dokumen & pgvector) dengan sitasi jawaban',
-    pkg3_f2: 'Integrasi API LLM, tool/function calling, & guardrails output',
-    pkg3_f3: 'Automasi workflow n8n / Make: webhook, form, email, hingga database',
-    pkg3_f4: 'Endpoint FastAPI atau Fastify siap integrasi ke aplikasi Anda',
-    pkg4_tag: 'Web Frontend & Fullstack',
-    pkg4_time: '3–7 hari',
-    pkg4_title: 'Landing Page & Web App Cepat (React / Next.js / Node)',
-    pkg4_price: 'Rp 1jt – Rp 3,5jt',
+      'Pencarian dokumen internal (pgvector RAG) dengan sitasi jawaban, integrasi API OpenAI / Gemini / Anthropic lengkap dengan tool calling, atau automasi alur kerja n8n / Make ke database dan CRM.',
+    pkg3_price: 'Rp 1,5jt – Rp 4jt',
+    pkg3_time: 'Estimasi 3–7 hari',
+    pkg4_tag: 'Web Frontend & Full-Stack',
+    pkg4_title: 'Landing Page Cepat & Web App (React / Next.js)',
     pkg4_desc:
-      'Bangun halaman penawaran yang cepat, mobile-first, dan siap konversi, atau selesaikan fitur web app dengan React/Next.js dan backend SQL.',
-    pkg4_f1: 'Desain modern responsif (mobile hingga desktop) & SEO dasar',
-    pkg4_f2: 'Integrasi tombol order/konsultasi WhatsApp, formulir, & API',
-    pkg4_f3: 'Dashboard admin atau autentikasi pengguna (jika dibutuhkan)',
-    pkg4_f4: 'Deploy gratis ke Vercel / Cloudflare Pages / VPS Anda',
-    pkg4_demo: 'Lihat Contoh Demo Landing Page →',
-    pkg_cta: 'Pesan Paket Ini',
-    projects_eyebrow: 'BUKTI KERJA NYATA',
-    projects_title: 'Proyek Produksi & Portofolio Terverifikasi',
+      'Halaman penawaran mobile-first dengan form konversi WhatsApp atau web app mini (auth + dashboard + CRUD API), siap deploy gratis di edge network.',
+    pkg4_demo: 'Buka Demo Klinik Live ↗',
+    pkg4_price: 'Rp 1jt – Rp 3,5jt',
+    pkg4_time: 'Estimasi 3–7 hari',
+    pkg_cta: 'Pesan Paket →',
+    projects_index: '02 / KARYA TERVERIFIKASI',
+    projects_title: 'Proyek Nyata di Lingkungan Produksi',
     projects_desc:
-      'Seluruh sistem di bawah ini benar-benar dibangun dan dijalankan secara nyata—bukan sekadar template latihan.',
+      'Seluruh studi kasus di bawah ini benar-benar dibangun, diuji, atau dijalankan secara live—bukan sekadar mockup latihan.',
     filter_all: 'Semua',
-    filter_fullstack: 'Fullstack & Backend',
+    filter_fullstack: 'Backend & Payment',
     filter_ai: 'AI & LLM',
     filter_mobile: 'Flutter Mobile',
-    cat_fullstack: 'Fullstack & Backend',
+    cat_fullstack: 'Backend & Payment',
     cat_ai: 'AI & LLM',
     cat_mobile: 'Flutter Mobile',
+    proj_view_repo: 'GitHub Repo ↗',
+    proj_view_live: 'Produk Live ↗',
+    proj_view_github: 'Profil GitHub ↗',
     proj1_desc:
       'Infrastruktur pembayaran multi-tenant berbasis Node.js, TypeScript, dan Fastify: validasi & routing webhook, proxy Midtrans Snap, signing kriptografi HMAC/SHA, retry asinkron, audit logging, serta dashboard admin React/Vite dengan test unit, integrasi, dan E2E.',
     proj2_desc:
@@ -84,112 +73,96 @@ const translations = {
       'Aplikasi pengingat konsumsi obat dengan jadwal pagi/siang/malam, statistik kepatuhan mingguan & bulanan, penyimpanan lokal, integrasi REST API, dan penjadwalan notifikasi lokal berbasis timezone.',
     proj6_desc:
       'Backend ASP.NET Core 8 dengan Clean Architecture (API, Application, Infrastructure, Domain), autentikasi Identity + JWT, persistensi MySQL lewat EF Core, serta pola logika aplikasi bergaya CQRS untuk produk kesehatan pasar Jepang.',
-    proj_view_repo: 'Lihat Repository GitHub →',
-    proj_view_live: 'Kunjungi Produk Live →',
-    proj_view_github: 'Lihat Profil GitHub →',
-    process_eyebrow: 'ALUR KERJA TRANSPARAN',
-    process_title: 'Proses Kerja Jelas dari Awal hingga Serah Terima',
-    process_desc:
-      'Dirancang agar klien tenang soal timeline, kualitas kode, dan keamanan pembayaran.',
+    process_index: '03 / ALUR KERJA',
+    process_title: 'Proses Ringkas dari Brief ke Serah Terima',
     step1_title: 'Diskusi 15 Menit',
     step1_desc:
-      'Kirim detail kendala atau target fitur Anda. Saya bantu petakan solusi tercepat beserta estimasi biaya dan waktu.',
+      'Kirim detail kendala atau target fitur. Saya petakan solusi teknis tercepat beserta estimasi biaya dan waktu.',
     step2_title: 'Scope & DP 50%',
     step2_desc:
-      'Ruang lingkup fitur, kriteria selesai, dan batas revisi disepakati tertulis sebelum pengerjaan dimulai.',
+      'Ruang lingkup fitur, kriteria selesai, dan batas 2x revisi minor disepakati tertulis sebelum kode ditulis.',
     step3_title: 'Eksekusi & Demo',
     step3_desc:
-      'Update progres berkala via staging link, video singkat, atau PR GitHub agar Anda bisa cek langsung sebelum final.',
+      'Update progres berkala via staging link, video singkat, atau PR GitHub agar Anda bisa verifikasi langsung.',
     step4_title: 'Pelunasan & Handover',
     step4_desc:
       'Setelah demo disetujui dan pelunasan 50% selesai, source code penuh, akses repo, dan panduan singkat diserahkan.',
-    contact_eyebrow: 'MARI BERKOLABORASI',
+    contact_index: '04 / KONTAK & KOLABORASI',
     contact_title: 'Punya Proyek Mendesak atau Slot Remote?',
     contact_desc:
-      'Kirim brief singkat atau tautan lowongan kontrak/freelance. Saya merespons dalam hitungan jam dan siap bekerja di zona waktu WIB (UTC+7) maupun overlap luar negeri mulai 01.00 WIB.',
-    contact_copy: 'Salin Email: syahriezafauzi1@gmail.com',
-    contact_email_btn: 'Kirim Email Langsung',
+      'Kirim brief singkat atau tautan kontrak remote. Berbasis di Blitar (WIB / UTC+7) dan siap overlap internasional mulai pukul 01.00 WIB.',
+    contact_copy: 'Salin Alamat Email',
+    contact_email_btn: 'Buka Aplikasi Email →',
     meta_edu_label: 'Pendidikan',
     meta_lang_label: 'Bahasa',
     meta_lang_val: 'Indonesia (Native) • English (Profesional)',
     meta_links_label: 'Tautan Resmi',
-    footer_copy: '© 2026 Syahrieza Ilham Noor Fauzi. Dibuat ringan dan siap deploy gratis.',
+    footer_copy: '© 2026 Syahrieza Ilham Noor Fauzi. Dibuat dengan Three.js & Poppins.',
     footer_top: 'Kembali ke atas ↑',
     toast_copied: 'Email berhasil disalin ke clipboard!',
     toast_copy_fail: 'Gagal menyalin otomatis. Email: syahriezafauzi1@gmail.com'
   },
   en: {
     nav_services: 'Services',
-    nav_projects: 'Projects',
-    nav_process: 'Workflow',
+    nav_projects: 'Work',
+    nav_process: 'Process',
     nav_contact: 'Contact',
-    nav_cta: 'Discuss a Project',
+    nav_cta: 'Discuss Project',
     nav_toggle_aria: 'Toggle navigation menu',
-    hero_status: 'Available for Freelance & Remote • 5–15 hrs/week',
-    hero_title:
-      'Fast Delivery for <span class="text-accent">Midtrans Payments</span>, <span class="text-accent">Flutter</span> Apps, <span class="text-accent">AI/RAG</span>, and <span class="text-accent">Web Apps</span>.',
+    hero_index: '00 / ENGINEER — BLITAR, ID (UTC+7)',
+    hero_status: 'Available • 5–15 hrs/week',
+    hero_title: 'Production systems built clean—from payment webhooks to AI.',
     hero_subtitle:
-      'I am Syahrieza Ilham Noor Fauzi, a Software Engineer (since May 2023) shipping end-to-end production systems across React/Next.js, Node.js/Fastify, Python/FastAPI, Flutter, and AI/LLM integrations. Fixed-scope sprints delivered in 2–7 days.',
-    hero_cta_primary: 'Email Me Directly',
-    hero_cta_secondary: 'View Service Packages',
-    hero_location: 'Blitar, Indonesia (UTC+7 • Open to international overlap from 01:00 WIB)',
-    services_eyebrow: 'FIXED-SCOPE PACKAGES',
-    services_title: 'Focused Solutions with Fast Turnaround',
+      'I am Syahrieza Ilham Noor Fauzi. Since May 2023 I have shipped web apps, Flutter mobile apps, and applied AI workflows focused on transaction reliability, clean architecture, and fast delivery.',
+    hero_cta_primary: 'Discuss a Project →',
+    hero_cta_secondary: 'Packages & Rates',
+    hero_fact_exp: 'Since May 2023',
+    hero_fact_tz: 'Overlap from 01:00 WIB',
+    hero_hint: 'Interactive 3D • Move pointer',
+    services_index: '01 / FIXED-SCOPE PACKAGES',
+    services_title: 'Clear Scope, Transparent Pricing, Shipped in Days',
     services_desc:
-      'Clear estimates with zero hidden fees. Safe milestone structure: 50% upfront deposit and 50% upon staging demo approval.',
+      'Built for product teams and founders who need fast, senior-grade execution without lengthy hiring cycles. Safe milestones: 50% upfront deposit and 50% upon staging demo approval.',
     pkg1_tag: 'Backend & Payment',
-    pkg1_time: '2–5 days',
-    pkg1_title: 'Midtrans Integration & Payment Webhooks',
-    pkg1_price: '$200 – $500',
+    pkg1_title: 'Midtrans & Payment Webhook Integration',
     pkg1_desc:
-      'Production-ready Midtrans Snap or Core API integration solving webhook verification, idempotency retries, and multi-tenant transaction logging.',
-    pkg1_f1: 'Midtrans Snap / Core API integration in Node.js, Python, or Laravel',
-    pkg1_f2: 'HMAC/SHA signature validation, webhook routing & async retries',
-    pkg1_f3: 'Transaction audit logs & basic monitoring dashboard',
-    pkg1_f4: 'Sandbox-to-production verification + endpoint documentation',
-    pkg2_tag: 'Mobile App',
-    pkg2_time: '2–5 days',
+      'Production-hardened Snap or Core API integration: HMAC/SHA signature validation, idempotency guards, async retries, and transaction audit logging in Node.js, Python, or Laravel.',
+    pkg1_price: '$200 – $500',
+    pkg1_time: 'Est. 2–5 days',
+    pkg2_tag: 'Flutter Mobile',
     pkg2_title: 'Flutter Bug Fix, API Integration & Feature Sprint',
-    pkg2_price: '$150 – $400',
     pkg2_desc:
-      'Unblock stalled Flutter apps with crash fixes, clean GetX/Dio API integration, or targeted new features built with maintainable architecture.',
-    pkg2_f1: 'Fix UI overflows, lifecycle crashes, and GetX reactive state bugs',
-    pkg2_f2: 'REST API integration (Dio), bearer-token auth & error handling',
-    pkg2_f3: 'Scheduled local notifications, image crop/compress, or MQTT realtime',
-    pkg2_f4: 'Clean separation across view, controller, repository, and model',
+      'Root-cause fixes for crashes, layout overflows, and GetX/lifecycle bugs; Dio REST integrations with bearer-token auth; plus scheduled local notifications, image compression, or real-time MQTT.',
+    pkg2_price: '$150 – $400',
+    pkg2_time: 'Est. 2–5 days',
     pkg3_tag: 'AI & Automation',
-    pkg3_time: '3–7 days',
-    pkg3_title: 'AI/LLM/RAG Integration & Workflow Automation',
-    pkg3_price: '$200 – $500',
+    pkg3_title: 'AI / RAG Pipelines & Workflow Automation',
     pkg3_desc:
-      'Connect internal documents, business APIs, and LLMs (OpenAI, Gemini, Anthropic) or automate repetitive workflows using n8n, Make, and Python/Node.',
-    pkg3_f1: 'RAG retrieval pipeline (pgvector / semantic search) with grounded responses',
-    pkg3_f2: 'LLM API integration, tool/function calling, and structured outputs',
-    pkg3_f3: 'n8n / Make automation connecting webhooks, forms, email, and databases',
-    pkg3_f4: 'Clean FastAPI or Fastify endpoints ready for your frontend',
-    pkg4_tag: 'Web Frontend & Fullstack',
-    pkg4_time: '3–7 days',
-    pkg4_title: 'Conversion Landing Page & Fast Web App (React / Next.js / Node)',
-    pkg4_price: '$200 – $500',
+      'Grounded internal document retrieval (pgvector RAG), OpenAI / Gemini / Anthropic APIs with tool calling, or n8n / Make automations syncing webhooks, databases, and CRMs.',
+    pkg3_price: '$200 – $500',
+    pkg3_time: 'Est. 3–7 days',
+    pkg4_tag: 'Web Frontend & Full-Stack',
+    pkg4_title: 'Conversion Landing Page & Fast Web App (React / Next.js)',
     pkg4_desc:
-      'Launch a fast, mobile-first landing page or ship full-stack React/Next.js features backed by SQL databases and clean APIs.',
-    pkg4_f1: 'Modern responsive UI (mobile to desktop) with solid SEO basics',
-    pkg4_f2: 'WhatsApp / lead form / API integration ready for conversions',
-    pkg4_f3: 'Admin dashboard or user authentication when required',
-    pkg4_f4: 'Free deployment setup on Vercel, Cloudflare Pages, or your VPS',
-    pkg4_demo: 'View Live Landing Page Demo →',
-    pkg_cta: 'Request This Package',
-    projects_eyebrow: 'VERIFIED WORK',
-    projects_title: 'Production Projects & Real Implementations',
+      'Mobile-first landing pages with lead/WhatsApp conversion flows or focused web apps (auth + dashboard + CRUD API), deployed free on edge infrastructure.',
+    pkg4_demo: 'Open Live Clinic Demo ↗',
+    pkg4_price: '$200 – $500',
+    pkg4_time: 'Est. 3–7 days',
+    pkg_cta: 'Request Package →',
+    projects_index: '02 / VERIFIED WORK',
+    projects_title: 'Real Systems Shipped to Production',
     projects_desc:
-      'Every project below represents real shipped work across backend infrastructure, AI workflows, and Flutter mobile apps.',
+      'Every project below represents actual shipped engineering across payment infrastructure, AI workflows, and Flutter mobile apps.',
     filter_all: 'All',
-    filter_fullstack: 'Fullstack & Backend',
+    filter_fullstack: 'Backend & Payment',
     filter_ai: 'AI & LLM',
     filter_mobile: 'Flutter Mobile',
-    cat_fullstack: 'Fullstack & Backend',
+    cat_fullstack: 'Backend & Payment',
     cat_ai: 'AI & LLM',
     cat_mobile: 'Flutter Mobile',
+    proj_view_repo: 'GitHub Repo ↗',
+    proj_view_live: 'Live Product ↗',
+    proj_view_github: 'GitHub Profile ↗',
     proj1_desc:
       'Multi-tenant payment infrastructure built with Node.js, TypeScript, and Fastify: webhook validation & routing, Midtrans Snap proxying, HMAC/SHA signing, async retries, audit logging, and a React/Vite admin dashboard with unit, integration, and E2E tests.',
     proj2_desc:
@@ -202,36 +175,31 @@ const translations = {
       'Flutter medication adherence app with morning/afternoon/evening schedules, weekly/monthly adherence stats, local storage, REST API integration, and timezone-aware local notifications.',
     proj6_desc:
       'ASP.NET Core 8 backend using Clean Architecture (API, Application, Infrastructure, Domain), Identity + JWT auth, MySQL persistence via EF Core, and CQRS-style logic for a Japan-market healthcare product.',
-    proj_view_repo: 'View GitHub Repository →',
-    proj_view_live: 'Visit Live Product →',
-    proj_view_github: 'View GitHub Profile →',
-    process_eyebrow: 'TRANSPARENT WORKFLOW',
-    process_title: 'Clear Process from Scoping to Handover',
-    process_desc:
-      'Structured so you always know the timeline, deliverable quality, and payment milestones.',
+    process_index: '03 / WORKFLOW',
+    process_title: 'Lean Process from Brief to Handover',
     step1_title: '15-Min Discovery',
     step1_desc:
-      'Share your blocker or feature goal. I map out the fastest technical path with a clear price and timeline.',
+      'Share your blocker or feature target. I map the fastest technical path with a clear fixed quote and timeline.',
     step2_title: 'Scope & 50% Deposit',
     step2_desc:
-      'Deliverables, acceptance criteria, and revision limits are agreed in writing before coding starts.',
+      'Deliverables, acceptance criteria, and a 2x minor revision cap are agreed in writing before coding starts.',
     step3_title: 'Build & Staging Demo',
     step3_desc:
       'Frequent async updates via staging links, short walkthroughs, or GitHub PRs so you can verify progress.',
     step4_title: 'Final 50% & Handover',
     step4_desc:
       'Once the demo is approved and final milestone paid, you receive full source code, repo access, and docs.',
-    contact_eyebrow: 'LET’S WORK TOGETHER',
+    contact_index: '04 / CONTACT & COLLABORATION',
     contact_title: 'Have an Urgent Project or Remote Contract?',
     contact_desc:
-      'Send a brief or contract role link. I respond within hours and collaborate smoothly from UTC+7 with overlap availability starting 01:00 WIB.',
-    contact_copy: 'Copy Email: syahriezafauzi1@gmail.com',
-    contact_email_btn: 'Send Direct Email',
+      'Send a short brief or contract role link. Based in Blitar (UTC+7) and open to international overlap starting 01:00 WIB.',
+    contact_copy: 'Copy Email Address',
+    contact_email_btn: 'Open Email App →',
     meta_edu_label: 'Education',
     meta_lang_label: 'Languages',
     meta_lang_val: 'Indonesian (Native) • English (Professional)',
     meta_links_label: 'Official Links',
-    footer_copy: '© 2026 Syahrieza Ilham Noor Fauzi. Lightweight static site ready for free deployment.',
+    footer_copy: '© 2026 Syahrieza Ilham Noor Fauzi. Built with Three.js & Poppins.',
     footer_top: 'Back to top ↑',
     toast_copied: 'Email copied to clipboard!',
     toast_copy_fail: 'Could not auto-copy. Email: syahriezafauzi1@gmail.com'
@@ -257,7 +225,7 @@ function showToast(message) {
   }, 3000);
 }
 
-// Menerapkan bahasa terpilih ke seluruh elemen bertanda data-i18n
+// Menerapkan bahasa ID atau EN ke seluruh elemen antarmuka
 function applyLanguage(lang) {
   const dict = translations[lang] || translations.id;
   currentLang = lang;
@@ -278,20 +246,21 @@ function applyLanguage(lang) {
   });
 
   const langToggle = document.getElementById('langToggle');
-  const langLabel = document.getElementById('langLabel');
-  if (langToggle && langLabel) {
-    langLabel.textContent = lang === 'id' ? 'ID / EN' : 'EN / ID';
+  if (langToggle) {
     langToggle.setAttribute(
       'aria-label',
       lang === 'id' ? 'Switch language to English' : 'Ganti bahasa ke Indonesia'
     );
+    langToggle.querySelectorAll('[data-lang-opt]').forEach((opt) => {
+      opt.classList.toggle('is-active', opt.getAttribute('data-lang-opt') === lang);
+    });
   }
 }
 
-// Menyiapkan filter kategori proyek
+// Filter kategori proyek dengan tab garis bawah minimalis
 function setupProjectFilter() {
-  const buttons = document.querySelectorAll('.filter-btn');
-  const cards = document.querySelectorAll('.project-card');
+  const buttons = document.querySelectorAll('.tab-btn');
+  const items = document.querySelectorAll('.work-item');
 
   buttons.forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -303,7 +272,7 @@ function setupProjectFilter() {
         item.setAttribute('aria-pressed', active ? 'true' : 'false');
       });
 
-      cards.forEach((card) => {
+      items.forEach((card) => {
         const category = card.getAttribute('data-category');
         const shouldShow = selected === 'all' || category === selected;
         card.classList.toggle('is-hidden', !shouldShow);
@@ -312,7 +281,19 @@ function setupProjectFilter() {
   });
 }
 
-// Menyiapkan tombol salin email dengan fallback untuk browser lama
+// Efek sorotan kursor halus pada kartu karya arsitektural
+function setupCardSpotlight() {
+  const items = document.querySelectorAll('.work-item');
+  items.forEach((card) => {
+    card.addEventListener('pointermove', (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+      card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+    });
+  });
+}
+
+// Tombol salin alamat email beserta fallback
 function setupCopyEmail() {
   const copyBtn = document.getElementById('copyEmailBtn');
   if (!copyBtn) return;
@@ -337,13 +318,13 @@ function setupCopyEmail() {
 
       showToast(copied ? dict.toast_copied : dict.toast_copy_fail);
     } catch (_err) {
-      // Fallback jika izin clipboard ditolak browser
+      // Cadangan jika izin clipboard dibatasi browser
       showToast(dict.toast_copy_fail);
     }
   });
 }
 
-// Menyiapkan toggle menu mobile
+// Toggle menu navigasi pada layar kecil
 function setupMobileNav() {
   const navToggle = document.getElementById('navToggle');
   const navMenu = document.getElementById('navMenu');
@@ -362,7 +343,7 @@ function setupMobileNav() {
   });
 }
 
-// Menyiapkan animasi reveal yang menghormati preferensi reduced-motion
+// Animasi muncul saat elemen masuk viewport
 function setupRevealAnimations() {
   const elements = document.querySelectorAll('.reveal');
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -381,13 +362,13 @@ function setupRevealAnimations() {
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.1 }
   );
 
   elements.forEach((el) => observer.observe(el));
 }
 
-// Inisialisasi saat DOM siap
+// Inisialisasi seluruh interaksi halaman
 document.addEventListener('DOMContentLoaded', () => {
   const langToggle = document.getElementById('langToggle');
   if (langToggle) {
@@ -398,6 +379,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   applyLanguage('id');
   setupProjectFilter();
+  setupCardSpotlight();
   setupCopyEmail();
   setupMobileNav();
   setupRevealAnimations();
